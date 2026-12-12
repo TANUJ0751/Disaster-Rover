@@ -7,6 +7,7 @@ import pandas as pd
 
 st.set_page_config(page_title="Live Rover Dashboard", layout="wide")
 st.title("📡 Realtime Rover Data")
+st.caption("Created by Tanuj Jain | [Website](https://tanujs.in) | [GitHub](https://github.com/TANUJ0751) | [LinkedIn](https://www.linkedin.com/in/tanujjainprofile)")
 
 
 
