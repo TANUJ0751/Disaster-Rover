@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 276" width="960" height="276" role="img" aria-labelledby="title description" color="#F3FCFC">
+<title id="title">Rover Telemetry</title>
+<desc id="description">Track four sensor readings over time. · Streamlit · Plotly · pandas</desc>
+<rect x="0" y="0" width="960" height="276" rx="18" fill="#0E303B" opacity="1"/>
+<defs><linearGradient id="wash" x1="0" x2="1" y1="0" y2=".34"><stop stop-color="#0E303B"/><stop offset="1" stop-color="#163f62"/></linearGradient></defs>
+<rect x="0" y="0" width="960" height="276" rx="18" fill="url(#wash)" opacity="1"/>
+<path d="M485 275l435 -251M485 0l475 275" stroke="#A0D1FF" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M525 275l435 -251M525 0l475 275" stroke="#A0D1FF" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M565 275l435 -251M565 0l475 275" stroke="#A0D1FF" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M605 275l435 -251M605 0l475 275" stroke="#A0D1FF" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M645 275l435 -251M645 0l475 275" stroke="#A0D1FF" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M685 275l435 -251M685 0l475 275" stroke="#A0D1FF" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M725 275l435 -251M725 0l475 275" stroke="#A0D1FF" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M765 275l435 -251M765 0l475 275" stroke="#A0D1FF" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M805 275l435 -251M805 0l475 275" stroke="#A0D1FF" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M845 275l435 -251M845 0l475 275" stroke="#A0D1FF" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M885 275l435 -251M885 0l475 275" stroke="#A0D1FF" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M925 275l435 -251M925 0l475 275" stroke="#A0D1FF" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M965 275l435 -251M965 0l475 275" stroke="#A0D1FF" stroke-width="1" opacity="0.078" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle opacity=".35" cx="775" cy="138" r="126" stroke="#A0D1FF" fill="none" stroke-width="1"/>
+<circle opacity=".55" cx="775" cy="138" r="112" stroke="#A0D1FF" fill="#0E303B" stroke-width="1"/>
+<circle cx="856" cy="235" r="4" stroke="#A0D1FF" fill="#A0D1FF" stroke-width="1"/>
+<circle cx="671" cy="208" r="4" stroke="#A0D1FF" fill="#A0D1FF" stroke-width="1"/>
+<circle cx="742" cy="16" r="4" stroke="#A0D1FF" fill="#A0D1FF" stroke-width="1"/>
+<path d="M40 45H68" stroke="#A0D1FF" stroke-width="4" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="82" y="52" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#A0D1FF" text-anchor="start">TELEMETRY DECK</text>
+<text x="40" y="139" font-family="Arial, sans-serif" font-size="61" font-weight="700" fill="#F3FCFC" text-anchor="start">Rover Telemetry</text>
+<text x="40" y="180" font-family="Arial, sans-serif" font-size="22" font-weight="500" fill="#DFECF1" text-anchor="start">Track four sensor readings over time.</text>
+<rect x="40" y="207" width="134.2" height="39" rx="18" fill="#A0D1FF" opacity="0.13"/>
+<text x="107.1" y="233" font-family="Arial, sans-serif" font-size="19" font-weight="500" fill="#A0D1FF" text-anchor="middle">Streamlit</text>
+<rect x="184.2" y="207" width="98.80000000000001" height="39" rx="18" fill="#A0D1FF" opacity="0.13"/>
+<text x="233.6" y="233" font-family="Arial, sans-serif" font-size="19" font-weight="500" fill="#A0D1FF" text-anchor="middle">Plotly</text>
+<rect x="293.0" y="207" width="98.80000000000001" height="39" rx="18" fill="#A0D1FF" opacity="0.13"/>
+<text x="342.4" y="233" font-family="Arial, sans-serif" font-size="19" font-weight="500" fill="#A0D1FF" text-anchor="middle">pandas</text>
+<g transform="translate(650 56) scale(0.99)">
+<g opacity=".17"><path d="M32 148H226L187 93H67ZM62 148L80 164H181L200 148M130 92V57" stroke="#A0D1FF" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="130" cy="56" r="9" stroke="#A0D1FF" fill="#0E303B" stroke-width="3"/>
+<path d="M103 37q-17 19 0 38M157 37q17 19 0 38" stroke="#F3FCFC" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M83 27q-27 29 0 58M177 27q27 29 0 58" stroke="#F3FCFC" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M63 17q-37 39 0 78M197 17q37 39 0 78" stroke="#F3FCFC" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g></g>
+<g transform="translate(646 49) scale(0.99)">
+<path d="M32 148H226L187 93H67ZM62 148L80 164H181L200 148M130 92V57" stroke="#A0D1FF" stroke-width="3" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="130" cy="56" r="9" stroke="#A0D1FF" fill="#0E303B" stroke-width="3"/>
+<path d="M103 37q-17 19 0 38M157 37q17 19 0 38" stroke="#F3FCFC" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M83 27q-27 29 0 58M177 27q27 29 0 58" stroke="#F3FCFC" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M63 17q-37 39 0 78M197 17q37 39 0 78" stroke="#F3FCFC" stroke-width="2" opacity="1" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>
